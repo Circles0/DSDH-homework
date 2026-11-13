@@ -1,0 +1,43 @@
+{
+  "documents_per_author": {
+    "李白": 15,
+    "杜甫": 15
+  },
+  "tokenizer": "jieba.lcut(text, HMM=True)",
+  "package_versions": {
+    "jieba": "0.42.1",
+    "scikit-learn": "1.9.1",
+    "matplotlib": "3.11.2",
+    "numpy": "2.5.4"
+  },
+  "stop_words": [
+    "乃",
+    "之",
+    "乎",
+    "也",
+    "以",
+    "其",
+    "所",
+    "於",
+    "焉",
+    "爲",
+    "者",
+    "而",
+    "與"
+  ],
+  "punctuation": "removed during corpus selection",
+  "titles_in_vectorizer": false,
+  "vectorizer": {
+    "min_df": 2,
+    "max_df": 0.8,
+    "ngram_range": [
+      1,
+      1
+    ],
+    "use_idf": true,
+    "smooth_idf": true,
+    "norm": "l2"
+  },
+  "ranking": "mean document TF-IDF by author, fit on the combined corpus",
+  "interpretation_caveat": "keywords require checking against original poem contexts"
+}

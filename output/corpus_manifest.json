@@ -1,0 +1,26 @@
+{
+  "source_url": "https://github.com/chinese-poetry/chinese-poetry",
+  "source_commit": "not available (individual raw JSON files)",
+  "source_collection": "全唐诗",
+  "source_period": "唐代（本次不作更细的写作年代判断）",
+  "download_date": "2026-11-13",
+  "source_files": 3,
+  "source_file_sha256": {
+    "poet.tang.8000.json": "ac3848e95b02736168003863795de4474838c2d6a71a24ca2a4a280ea5177773",
+    "poet.tang.11000.json": "9adf1835246053c821d99af39ce9092e14a94e1baf91740098bd9fc6f6f1cd27",
+    "poet.tang.12000.json": "ec43d055a219d52ecdb58cd30a8a444189392f0d68b92a41495df1c72c5fd095"
+  },
+  "authors": [
+    "李白",
+    "杜甫"
+  ],
+  "selection": "正文按中文标点拆为四句，每句恰好七个汉字；同作者按正文去重；同一标题连作最多抽一首",
+  "candidate_counts": {
+    "李白": 86,
+    "杜甫": 104
+  },
+  "selected_per_author": 15,
+  "random_seed": 20261112,
+  "title_in_analysis": false,
+  "review_required": true
+}
