@@ -1,8 +1,6 @@
 # 人文社科期刊六圈层图谱修改报告
 
-[打开修改后的 HTML 文件（ChatGPT）](https://chatgpt.com/library?file_id=libfile_504b670ea3bc81919be1ee34358a1d38&account_id=personal) · [打开本地 HTML 文件](./journal-six-rings.html)
-
-提交作业时，可将本报告和 `journal-six-rings.html` 放在同一文件夹，方便老师通过本地入口查看。
+https://github.com/Circles0/DSDH-homework/blob/main/journal-six-rings%20(1).html
 
 ## 一、修改目标
 
