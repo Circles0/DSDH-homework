@@ -1,6 +1,6 @@
 # 人文社科期刊六圈层图谱修改报告
 
-https://github.com/Circles0/DSDH-homework/blob/main/journal-six-rings%20(1).html
+修改后的图谱链接：https://github.com/Circles0/DSDH-homework/blob/main/journal-six-rings%20(1).html
 
 ## 一、修改目标
 
